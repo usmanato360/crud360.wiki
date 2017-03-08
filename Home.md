@@ -1,7 +1,6 @@
 **Welcome to the Crud360 wiki!**
 
-Crud360 is an advanced yet easy to configure system to quickly deploy administration panels for your web projects.
-Crud360 is mobile friendly and is based on bootstrap.
+Crud360 is not your average CRUD (Create, Read, Update, Delete) system, it is much more than a traditional code generator/crud system. It is an advanced yet easy to configure System to quickly deploy administration panels for your web projects. Crud360 is mobile friendly and is based on bootstrap.
 
 **Crud360 Feature List**
 * PDO based (SQL injection free)                                     
