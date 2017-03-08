@@ -34,7 +34,7 @@ Crud360 is mobile friendly and is based on bootstrap.
 * Prevention of primarykey editing                                   
 * AND MUCH MORE!!! AND MUCH MORE TO COME!                  
 
-
+Contact if you have questions or need support at usman@orbit360.net
 
 
 
